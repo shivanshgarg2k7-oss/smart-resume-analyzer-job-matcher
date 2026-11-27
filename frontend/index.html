@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Resume Analyzer & Job Matcher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Smart Resume Analyzer & Job Matcher</h1>
+            <p>Extract skills, calculate candidate match scores, identify skill gaps, and rank applicants.</p>
+        </header>
+
+        <section class="card form-section">
+            <h2>Job Requirements</h2>
+            <div class="form-grid">
+                <div class="input-group">
+                    <label for="jobTitle">Job Title</label>
+                    <input type="text" id="jobTitle" placeholder="e.g., Java Backend Developer" value="Java Developer">
+                </div>
+
+                <div class="input-group">
+                    <label for="requiredSkills">Required Skills (comma-separated)</label>
+                    <input type="text" id="requiredSkills" placeholder="e.g., Java, SQL, HTML, CSS, JavaScript" value="Java, SQL, HTML, CSS">
+                </div>
+
+                <div class="input-group">
+                    <label for="minExperience">Minimum Years of Experience</label>
+                    <input type="number" id="minExperience" min="0" max="30" value="2">
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="resumeFiles">Upload Candidate Resumes (.txt)</label>
+                <input type="file" id="resumeFiles" multiple accept=".txt">
+            </div>
+
+            <div class="button-row">
+                <button id="analyzeBtn" class="btn primary">Analyze & Rank Candidates</button>
+                <button id="loadCsvBtn" class="btn secondary">Load Java Report (ranked_report.csv)</button>
+            </div>
+        </section>
+
+        <section class="card results-section">
+            <h2>Candidate Rankings</h2>
+            <div class="table-wrapper">
+                <table id="resultsTable">
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Candidate Name</th>
+                            <th>Education</th>
+                            <th>Experience</th>
+                            <th>Match Score</th>
+                            <th>Matched Skills</th>
+                            <th>Recommended Missing Skills</th>
+                        </tr>
+                    </thead>
+                    <tbody id="resultsBody">
+                        <tr>
+                            <td colspan="7" class="empty-msg">Enter skills & experience above, then click Analyze or Load Java Report.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
