@@ -1,0 +1,4 @@
+Name: Aman Sharma
+Education: B.E. Computer Science and Engineering, Chitkara University
+Experience: 2 years as Junior Java Developer
+Skills: Java, OOP, Collections, SQL, Git, HTML, CSS

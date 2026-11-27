@@ -1,0 +1,2 @@
+Role: Java Backend Developer
+Requirements: Strong knowledge of Java, OOP, Collections, Multithreading, SQL, JDBC, and Git.

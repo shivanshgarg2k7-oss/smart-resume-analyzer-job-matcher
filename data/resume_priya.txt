@@ -1,0 +1,4 @@
+Name: Priya Verma
+Education: B.Tech Computer Science
+Experience: 3 years in Backend Engineering
+Skills: Java, OOP, Collections, Multithreading, SQL, JDBC, Git
