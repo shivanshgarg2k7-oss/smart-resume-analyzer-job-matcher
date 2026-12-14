@@ -1,0 +1,4 @@
+Name: Karthik Khanna
+Education: B.Tech Information Technology
+Experience: 7 years as Software Development Engineer
+Skills: Git, Multithreading, SQL, Python, CSS, Data Structures, JDBC

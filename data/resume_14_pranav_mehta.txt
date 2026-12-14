@@ -1,0 +1,4 @@
+Name: Pranav Mehta
+Education: B.Tech Computer Science and Engineering
+Experience: 4 years as Web Application Developer
+Skills: MySQL, Multithreading, C++, Collections

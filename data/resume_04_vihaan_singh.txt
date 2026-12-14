@@ -1,0 +1,4 @@
+Name: Vihaan Singh
+Education: B.Sc. Computer Science
+Experience: 5 years as Java Backend Developer
+Skills: SQL, Git, JDBC, Python, CSS

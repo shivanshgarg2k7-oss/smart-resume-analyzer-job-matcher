@@ -1,0 +1,4 @@
+Name: Rohan Kapoor
+Education: M.Tech Computer Science
+Experience: 1 years as Junior Java Developer
+Skills: Python, OOP, SQL, MySQL, Collections, JavaScript

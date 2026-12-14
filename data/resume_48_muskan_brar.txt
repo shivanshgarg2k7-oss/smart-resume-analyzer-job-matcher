@@ -1,0 +1,4 @@
+Name: Muskan Brar
+Education: B.Sc. Computer Science
+Experience: 2 years as Java Backend Developer
+Skills: OOP, Java, MySQL, JavaScript, SQL, Multithreading, JDBC

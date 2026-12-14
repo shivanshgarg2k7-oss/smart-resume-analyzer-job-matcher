@@ -1,0 +1,4 @@
+Name: Diya Mishra
+Education: B.Sc. Computer Science
+Experience: 0 years (Fresher, trained as Full Stack Developer)
+Skills: Java, Multithreading, MySQL, Collections, JavaScript, Git, CSS

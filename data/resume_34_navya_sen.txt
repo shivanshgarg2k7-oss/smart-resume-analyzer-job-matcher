@@ -1,0 +1,4 @@
+Name: Navya Sen
+Education: MCA (Master of Computer Applications)
+Experience: 0 years (Fresher, trained as Java Backend Developer)
+Skills: Python, C++, MySQL, Data Structures, CSS, OOP, Git, Collections, Multithreading

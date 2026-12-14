@@ -1,0 +1,4 @@
+Name: Advaith Shah
+Education: B.E. Computer Science and Engineering, Chitkara University
+Experience: 4 years as Full Stack Developer
+Skills: Python, CSS, MySQL, Git, OOP, SQL, C++, Collections

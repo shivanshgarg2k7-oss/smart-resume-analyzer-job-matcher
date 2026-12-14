@@ -1,0 +1,4 @@
+Name: Pooja Murthy
+Education: M.Tech Computer Science
+Experience: 3 years as Backend Software Engineer
+Skills: Git, OOP, Multithreading, HTML, C++, SQL

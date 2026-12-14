@@ -1,0 +1,4 @@
+Name: Angel Banerjee
+Education: M.Tech Computer Science
+Experience: 5 years as Software Development Engineer
+Skills: CSS, MySQL, OOP, Collections, Git, Java, Python, JDBC, SQL

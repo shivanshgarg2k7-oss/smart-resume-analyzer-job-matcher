@@ -1,0 +1,4 @@
+Name: Shaurya Joshi
+Education: B.Tech Information Technology
+Experience: 4 years as Full Stack Developer
+Skills: JavaScript, OOP, Git, MySQL, HTML

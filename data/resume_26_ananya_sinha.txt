@@ -1,0 +1,4 @@
+Name: Ananya Sinha
+Education: B.E. Computer Science and Engineering, Chitkara University
+Experience: 0 years (Fresher, trained as Backend Software Engineer)
+Skills: C++, Multithreading, Collections, JavaScript, SQL

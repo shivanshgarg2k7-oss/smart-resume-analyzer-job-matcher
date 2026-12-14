@@ -1,0 +1,4 @@
+Name: Shruti Mukherjee
+Education: B.Sc. Computer Science
+Experience: 0 years (Fresher, trained as Backend Software Engineer)
+Skills: JavaScript, C++, OOP, Java

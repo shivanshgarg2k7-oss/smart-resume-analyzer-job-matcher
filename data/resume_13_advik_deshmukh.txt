@@ -1,0 +1,4 @@
+Name: Advik Deshmukh
+Education: B.Tech Computer Science and Engineering
+Experience: 2 years as Full Stack Developer
+Skills: Multithreading, HTML, Python, Data Structures, CSS, Collections, MySQL, OOP, Java

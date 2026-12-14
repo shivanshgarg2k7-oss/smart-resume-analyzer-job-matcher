@@ -1,0 +1,4 @@
+Name: Simran Gill
+Education: M.Tech Computer Science
+Experience: 5 years as Database & Backend Developer
+Skills: CSS, JDBC, HTML, Git

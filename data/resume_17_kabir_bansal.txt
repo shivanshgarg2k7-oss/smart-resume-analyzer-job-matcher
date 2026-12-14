@@ -1,0 +1,4 @@
+Name: Kabir Bansal
+Education: B.Tech Computer Science and Engineering
+Experience: 1 years as Systems Programmer
+Skills: Git, OOP, C++, JavaScript

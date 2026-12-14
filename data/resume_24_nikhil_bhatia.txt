@@ -1,0 +1,4 @@
+Name: Nikhil Bhatia
+Education: B.Tech Computer Science and Engineering
+Experience: 3 years as Software Development Engineer
+Skills: OOP, Collections, C++, Multithreading, JavaScript

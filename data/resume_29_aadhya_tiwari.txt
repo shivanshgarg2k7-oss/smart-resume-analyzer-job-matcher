@@ -1,0 +1,4 @@
+Name: Aadhya Tiwari
+Education: BCA (Bachelor of Computer Applications)
+Experience: 0 years (Fresher, trained as Junior Java Developer)
+Skills: Collections, OOP, Git, C++, Java, JavaScript, Python, Multithreading

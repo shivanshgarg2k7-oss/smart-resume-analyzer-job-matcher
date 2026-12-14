@@ -1,0 +1,4 @@
+Name: Nandini Rajput
+Education: B.E. Computer Science and Engineering, Chitkara University
+Experience: 1 years as Database & Backend Developer
+Skills: JavaScript, Git, JDBC, Multithreading, HTML, OOP

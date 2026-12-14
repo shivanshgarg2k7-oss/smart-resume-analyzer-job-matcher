@@ -1,0 +1,4 @@
+Name: Aarush Agarwal
+Education: B.Tech Information Technology
+Experience: 0 years (Fresher, trained as Web Application Developer)
+Skills: Java, Python, JDBC, MySQL, SQL, Data Structures, HTML

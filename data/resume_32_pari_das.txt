@@ -1,0 +1,4 @@
+Name: Pari Das
+Education: B.Sc. Computer Science
+Experience: 2 years as Java Backend Developer
+Skills: JDBC, Git, Python, Java, Collections, JavaScript, OOP

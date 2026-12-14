@@ -1,0 +1,4 @@
+Name: Sneha Pillai
+Education: B.Tech Information Technology
+Experience: 2 years as Database & Backend Developer
+Skills: C++, JavaScript, JDBC, Multithreading

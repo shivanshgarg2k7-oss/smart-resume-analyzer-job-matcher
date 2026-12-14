@@ -1,0 +1,4 @@
+Name: Reyansh Reddy
+Education: B.Tech Computer Science and Engineering
+Experience: 3 years as Backend Software Engineer
+Skills: MySQL, Collections, CSS, JDBC, C++, JavaScript, OOP

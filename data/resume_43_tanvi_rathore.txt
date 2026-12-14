@@ -1,0 +1,4 @@
+Name: Tanvi Rathore
+Education: B.Sc. Computer Science
+Experience: 5 years as Junior Java Developer
+Skills: MySQL, C++, HTML, Data Structures

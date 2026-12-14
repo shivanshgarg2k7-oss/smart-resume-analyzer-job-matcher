@@ -1,0 +1,4 @@
+Name: Neha Rao
+Education: BCA (Bachelor of Computer Applications)
+Experience: 2 years as Database & Backend Developer
+Skills: Java, MySQL, JDBC, Data Structures, JavaScript

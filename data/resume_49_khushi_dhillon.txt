@@ -1,0 +1,4 @@
+Name: Khushi Dhillon
+Education: Bachelor of Engineering in Software Engineering
+Experience: 7 years as Systems Programmer
+Skills: SQL, OOP, Collections, C++, Python, MySQL, JDBC, Java, HTML

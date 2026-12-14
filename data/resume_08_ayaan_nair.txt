@@ -1,0 +1,4 @@
+Name: Ayaan Nair
+Education: M.Tech Computer Science
+Experience: 4 years as Backend Software Engineer
+Skills: CSS, C++, OOP, SQL, Git, Collections, Multithreading, HTML

@@ -1,0 +1,4 @@
+Name: Aditya Gupta
+Education: B.E. Computer Science and Engineering, Chitkara University
+Experience: 3 years as Database & Backend Developer
+Skills: Collections, HTML, MySQL, Java, C++

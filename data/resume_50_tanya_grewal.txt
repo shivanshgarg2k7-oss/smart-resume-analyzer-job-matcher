@@ -1,0 +1,4 @@
+Name: Tanya Grewal
+Education: MCA (Master of Computer Applications)
+Experience: 3 years as Software Development Engineer
+Skills: Java, Data Structures, SQL, Collections, HTML

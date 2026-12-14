@@ -1,0 +1,4 @@
+Name: Harshita Sandhu
+Education: B.Tech Computer Science and Engineering
+Experience: 4 years as Java Backend Developer
+Skills: Multithreading, JDBC, Data Structures, MySQL, OOP, C++, SQL, Collections, Git

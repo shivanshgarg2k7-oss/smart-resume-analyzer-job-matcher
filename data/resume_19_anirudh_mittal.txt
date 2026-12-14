@@ -1,0 +1,4 @@
+Name: Anirudh Mittal
+Education: BCA (Bachelor of Computer Applications)
+Experience: 7 years as Systems Programmer
+Skills: SQL, Data Structures, Python, JDBC

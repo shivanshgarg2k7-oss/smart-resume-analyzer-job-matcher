@@ -1,0 +1,4 @@
+Name: Varun Sethi
+Education: MCA (Master of Computer Applications)
+Experience: 7 years as Software Development Engineer
+Skills: Collections, Git, OOP, Python

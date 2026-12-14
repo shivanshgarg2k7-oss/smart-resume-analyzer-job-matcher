@@ -1,0 +1,4 @@
+Name: Siddharth Chopra
+Education: B.Sc. Computer Science
+Experience: 6 years as Systems Programmer
+Skills: Java, CSS, Git, JavaScript, Python, Data Structures, Multithreading, JDBC, C++

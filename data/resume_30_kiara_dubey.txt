@@ -1,0 +1,4 @@
+Name: Kiara Dubey
+Education: B.Tech Information Technology
+Experience: 1 years as Backend Software Engineer
+Skills: Data Structures, SQL, Multithreading, Python, HTML, Git, Java, MySQL, Collections

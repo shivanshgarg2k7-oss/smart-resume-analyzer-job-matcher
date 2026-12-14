@@ -1,0 +1,4 @@
+Name: Saanvi Pandey
+Education: B.Tech Information Technology
+Experience: 3 years as Java Backend Developer
+Skills: Java, HTML, JavaScript, OOP, Data Structures

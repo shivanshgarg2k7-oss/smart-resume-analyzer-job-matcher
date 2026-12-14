@@ -1,0 +1,4 @@
+Name: Atharv Kulkarni
+Education: B.Sc. Computer Science
+Experience: 6 years as Web Application Developer
+Skills: C++, OOP, Collections, Python, Java

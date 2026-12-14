@@ -1,0 +1,4 @@
+Name: Krishna Iyer
+Education: M.Tech Computer Science
+Experience: 5 years as Junior Java Developer
+Skills: Data Structures, Java, JDBC, Multithreading, MySQL

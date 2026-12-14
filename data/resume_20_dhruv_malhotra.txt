@@ -1,0 +1,4 @@
+Name: Dhruv Malhotra
+Education: B.E. Computer Science and Engineering, Chitkara University
+Experience: 3 years as Software Development Engineer
+Skills: Python, JavaScript, CSS, Java

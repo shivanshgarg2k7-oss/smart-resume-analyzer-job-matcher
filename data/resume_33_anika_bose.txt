@@ -1,0 +1,4 @@
+Name: Anika Bose
+Education: M.Tech Computer Science
+Experience: 4 years as Full Stack Developer
+Skills: Python, SQL, JDBC, MySQL, C++, Collections

@@ -1,0 +1,4 @@
+Name: Ishita Thakur
+Education: B.Tech Computer Science and Engineering
+Experience: 6 years as Software Development Engineer
+Skills: Java, JavaScript, Multithreading, Data Structures, OOP, HTML

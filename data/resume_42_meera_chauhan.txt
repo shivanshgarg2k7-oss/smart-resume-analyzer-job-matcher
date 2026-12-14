@@ -1,0 +1,4 @@
+Name: Meera Chauhan
+Education: M.Tech Computer Science
+Experience: 3 years as Junior Java Developer
+Skills: SQL, Multithreading, JDBC, MySQL, Python, CSS, JavaScript, Collections, OOP

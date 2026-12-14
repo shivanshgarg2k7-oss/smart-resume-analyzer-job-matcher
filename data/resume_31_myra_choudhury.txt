@@ -1,0 +1,4 @@
+Name: Myra Choudhury
+Education: B.Sc. Computer Science
+Experience: 5 years as Java Backend Developer
+Skills: CSS, JavaScript, JDBC, SQL, MySQL

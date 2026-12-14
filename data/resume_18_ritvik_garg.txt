@@ -1,0 +1,4 @@
+Name: Ritvik Garg
+Education: Bachelor of Engineering in Software Engineering
+Experience: 2 years as Java Backend Developer
+Skills: Data Structures, HTML, Multithreading, SQL, OOP, CSS, MySQL, Git

@@ -1,0 +1,4 @@
+Name: Riya Chatterjee
+Education: MCA (Master of Computer Applications)
+Experience: 0 years (Fresher, trained as Junior Java Developer)
+Skills: Git, C++, CSS, MySQL, Data Structures, Collections
